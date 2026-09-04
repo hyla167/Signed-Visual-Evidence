@@ -1,0 +1,27 @@
+dataset: cvbench
+n_samples: null
+seed: 0
+
+model:
+  name: qwen2.5-vl-7b
+  dtype: auto
+  max_model_len: 8192
+  gpu_memory_utilization: 0.8
+  enforce_eager: true
+  max_num_seqs: 64
+
+generation:
+  max_new_tokens: 64
+  seed: 0
+  n_samples: 10
+  sample_temperature: 1.0
+
+score:
+  topk_logprobs: 20
+  neutral_reference: blank
+  lam: 0.20
+  mu: 0.35
+
+eval:
+  judge_gpu_memory_utilization: 0.8
+  judge_max_model_len: 2048

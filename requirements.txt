@@ -1,0 +1,13 @@
+torch>=2.6
+vllm>=0.8
+transformers>=4.51
+datasets>=3.0
+huggingface_hub>=0.30
+accelerate>=1.0
+pillow>=10.0
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.4
+pyarrow>=15.0
+pyyaml>=6.0
