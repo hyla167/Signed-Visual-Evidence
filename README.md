@@ -237,7 +237,7 @@ If you use this code or PRISM in your work, please cite:
 ```bibtex
 @inproceedings{prism2026,
   title     = {What Entropy Cannot See: Signed Visual Evidence for Training-Free Uncertainty in Vision--Language Models},
-  author    = {Anonymous Author(s)},
+  author    = {Hy Nguyen Gia La, Luu Anh Tuan, Luke Ong},
   booktitle = {2nd Workshop on Grounded and Faithful Vision-Language Models for Real-World Deployment},
   year      = {2026}
 }
